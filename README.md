@@ -1,2 +1,2 @@
 # Assembly-Components
-This is a SAP DM POD Plugin created to manage and assemble products used to create the desired product
+Developed an SAP DM POD Plugin to manage and assemble components, enabling efficient production and accurate product building.
